@@ -7,9 +7,7 @@ Welcome to the qpy wiki!
 
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
- <title>
-  Untitled
- </title>
+
  <link href="https://github.com/gharib85/qpy/blob/main/documentation/HTMLFiles/doc.css" rel="stylesheet" type="text/css" />
 </head>
 
