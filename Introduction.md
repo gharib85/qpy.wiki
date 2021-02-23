@@ -1,4 +1,5 @@
-Welcome to the qpy wiki!
+Welcome to the QDynamica wiki!
+
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1 plus MathML 2.0//EN"
         "HTMLFiles/xhtml-math11-f.dtd">
